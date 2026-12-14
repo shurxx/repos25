@@ -1,5 +1,6 @@
 #include<stdio.h>
 #include<Windows.h>
+//измен1
 //#define PR(a, b) (2*(a+b))
 //int main()
 //{
